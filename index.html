@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея нейро-мебели</title>
+    <link rel="stylesheet" href="./fonts/fonts.css">
+    <link rel="stylesheet" href="./style.css">
+    <!-- ПОЛНОСТЬЮ ОТКЛЮЧАЕМ ВСЕ ДВИЖЕНИЯ КАРТИНОК -->
+    <style>
+        /* ЖЕСТКО ОТКЛЮЧАЕМ ВСЕ ЭФФЕКТЫ */
+        .gallery__item,
+        .gallery__item *,
+        .gallery__item img,
+        .gallery__item:hover,
+        .gallery__item:hover img,
+        .gallery__item:focus,
+        .gallery__item:focus img,
+        .gallery__item:active,
+        .gallery__item:active img {
+            transform: none !important;
+            scale: none !important;
+            transition: none !important;
+            animation: none !important;
+            filter: none !important;
+            opacity: 1 !important;
+            cursor: default !important;
+            pointer-events: none !important;
+        }
+        
+        /* ОСТАВЛЯЕМ ТОЛЬКО ТЕКСТ ИНТЕРАКТИВНЫМ */
+        .item-info,
+        .item-info * {
+            pointer-events: auto !important;
+            cursor: auto !important;
+        }
+        
+        /* УБИРАЕМ ЛЮБЫЕ ВОЗМОЖНЫЕ ТРАНСФОРМАЦИИ */
+        img {
+            transform: none !important;
+            transition: none !important;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="header">
+        <div class="header__overlay">
+            <div class="center">
+                <div class="top-bar">
+                    <div class="left-menu">ИНТЕРЬЕР.</div>
+                    <div class="right-menu">
+                        <span>каталог</span>
+                        <span>корзина</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="divider"></div>
+            
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Всё, чего</h1>
+                    <h1 class="hero-title">заслуживает ваш дом</h1>
+                    <h2 class="hero-subtitle">Ваша мебель — ваше отражение</h2>
+                    <a href="#" class="hero-link">Перейти в каталог</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    
+    <div class="content">
+        <h2 class="catalog-title">Каталог товаров</h2>
+        <ul class="gallery" id="gallery">
+            <li class="gallery__item">
+                <img src="./images/1.png" alt="Кровать TATRAN" loading="lazy">
+                <div class="item-info">
+                    <div class="item-title">Кровать TATRAN</div>
+                    <div class="item-description">основание из полированной нержавеющей стали, придает оригинальный парящий эффект</div>
+                    <div class="item-price">120 000 руб</div>
+                </div>
+            </li>
+            <li class="gallery__item">
+                <img src="./images/2.png" alt="Кресло VIORA" loading="lazy">
+                <div class="item-info">
+                    <div class="item-title">Кресло VIORA</div>
+                    <div class="item-description">мягкое и уютное, аккуратное и стильное. Упругие подушки сиденья и приятная на ощупь ткань.</div>
+                    <div class="item-price">21 000 руб</div>
+                </div>
+            </li>
+            <li class="gallery__item">
+                <img src="./images/3.png" alt="Стол MENU" loading="lazy">
+                <div class="item-info">
+                    <div class="item-title">Стол MENU</div>
+                    <div class="item-description">для того чтобы трапезничать было приятно, необходим правильный обеденный стол.</div>
+                    <div class="item-price">34 000 руб</div>
+                </div>
+            </li>
+            <li class="gallery__item">
+                <img src="./images/4.png" alt="кресло ASKESTA" loading="lazy">
+                <div class="item-info">
+                    <div class="item-title">кресло ASKESTA</div>
+                    <div class="item-description">высокоэластичный пенополируетан в "начинке" кресла надежный и долговечный</div>
+                    <div class="item-price">68 000 руб</div>
+                </div>
+            </li>
+            <li class="gallery__item">
+                <img src="./images/5.png" alt="стол NORMAN" loading="lazy">
+                <div class="item-info">
+                    <div class="item-title">стол NORMAN</div>
+                    <div class="item-description">прекрасно переносит солнечные лучи, перепады влажности и любые осадки</div>
+                    <div class="item-price">40 000 руб</div>
+                </div>
+            </li>
+            <li class="gallery__item">
+                <img src="./images/6.png" alt="диван NASTAN" loading="lazy">
+                <div class="item-info">
+                    <div class="item-title">диван NASTAN</div>
+                    <div class="item-description">модель отличается простотой линий и форм, отсутствием броского декора</div>
+                    <div class="item-price">80 000 руб</div>
+                </div>
+            </li>
+        </ul>
+    </div>
+    
+   
+    <div class="footer">
+        <p class="footer__text">выполнено Иванченко Василисой</p>
+    </div>
+</body>
+</html>
